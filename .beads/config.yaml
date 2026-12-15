@@ -53,4 +53,6 @@
 # - github.org
 # - github.repo
 
-sync.remote: "git+https://github.com/Mattilsynet/gh-report.git"
+dolt.local-only: true
+import.auto: false
+no-push: true
